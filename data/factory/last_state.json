@@ -8,43 +8,43 @@
 "10": {
 "in_service": false,
 "price": "1000",
-"started_at": "2026-11-29T16:20:58",
+"started_at": "2026-11-30T19:05:22",
 "state": "0"
 },
 "11": {
 "in_service": false,
 "price": "1000",
-"started_at": "2026-11-29T20:39:26",
+"started_at": "2026-11-30T19:40:34",
 "state": "0"
 },
 "13": {
 "in_service": false,
 "price": "300",
-"started_at": "2026-11-30T10:39:00",
+"started_at": "2026-11-30T23:52:57",
 "state": "0"
 },
 "14": {
 "in_service": false,
 "price": "300",
-"started_at": "2026-11-29T21:09:32",
+"started_at": "2026-11-30T19:21:52",
 "state": "0"
 },
 "15": {
 "in_service": false,
 "price": "300",
-"started_at": "2026-11-30T12:28:30",
+"started_at": "2026-11-30T20:37:08",
 "state": "0"
 },
 "16": {
 "in_service": false,
 "price": "300",
-"started_at": "2026-11-30T12:02:27",
+"started_at": "2026-11-30T19:22:11",
 "state": "0"
 },
 "17": {
 "in_service": false,
 "price": "90",
-"started_at": "2026-11-29T17:01:06",
+"started_at": "2026-11-30T14:35:52",
 "state": "1"
 },
 "18": {
@@ -62,7 +62,7 @@
 "2": {
 "in_service": false,
 "price": "590",
-"started_at": "2026-11-29T17:02:40",
+"started_at": "2026-11-30T15:41:17",
 "state": "0"
 },
 "20": {
@@ -92,7 +92,7 @@
 "24": {
 "in_service": false,
 "price": "160",
-"started_at": "2026-11-29T20:39:26",
+"started_at": "2026-11-30T19:40:34",
 "state": "1"
 },
 "3": {
@@ -104,37 +104,37 @@
 "4": {
 "in_service": false,
 "price": "500",
-"started_at": "2026-11-29T17:01:06",
+"started_at": "2026-11-30T18:35:03",
 "state": "0"
 },
 "5": {
 "in_service": false,
 "price": "500",
-"started_at": "2026-11-29T16:35:11",
+"started_at": "2026-11-30T14:29:21",
 "state": "0"
 },
 "6": {
 "in_service": false,
 "price": "500",
-"started_at": "2026-11-30T12:04:59",
+"started_at": "2026-11-30T22:49:11",
 "state": "0"
 },
 "7": {
 "in_service": false,
 "price": "1000",
-"started_at": "2026-11-30T10:06:11",
+"started_at": "2026-11-30T14:14:46",
 "state": "0"
 },
 "8": {
 "in_service": false,
 "price": "1200",
-"started_at": "2026-11-30T09:16:09",
+"started_at": "2026-11-30T22:43:47",
 "state": "0"
 },
 "9": {
 "in_service": false,
 "price": "1200",
-"started_at": "2026-11-30T09:48:08",
+"started_at": "2026-11-30T18:30:43",
 "state": "0"
 }
 }
