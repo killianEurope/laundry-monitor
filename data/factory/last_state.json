@@ -2,43 +2,43 @@
 "1": {
 "in_service": false,
 "price": "590",
-"started_at": "2026-12-05T07:24:18",
+"started_at": "2026-12-08T18:04:59",
 "state": "0"
 },
 "10": {
 "in_service": false,
 "price": "1000",
-"started_at": "2026-12-08T11:02:29",
+"started_at": "2026-12-08T20:05:38",
 "state": "0"
 },
 "11": {
 "in_service": false,
 "price": "1000",
-"started_at": "2026-12-06T14:39:11",
+"started_at": "2026-12-08T20:06:48",
 "state": "0"
 },
 "13": {
 "in_service": false,
 "price": "300",
-"started_at": "2026-12-08T12:31:04",
+"started_at": "2026-12-08T22:48:36",
 "state": "0"
 },
 "14": {
 "in_service": false,
 "price": "300",
-"started_at": "2026-12-08T12:43:03",
+"started_at": "2026-12-08T21:58:28",
 "state": "0"
 },
 "15": {
 "in_service": false,
 "price": "300",
-"started_at": "2026-12-08T12:16:52",
+"started_at": "2026-12-08T21:59:12",
 "state": "0"
 },
 "16": {
 "in_service": false,
 "price": "300",
-"started_at": "2026-12-08T11:53:54",
+"started_at": "2026-12-08T22:43:36",
 "state": "0"
 },
 "17": {
@@ -62,19 +62,19 @@
 "2": {
 "in_service": false,
 "price": "590",
-"started_at": "2026-12-08T10:59:06",
+"started_at": "2026-12-08T18:05:38",
 "state": "0"
 },
 "20": {
 "in_service": false,
 "price": "160",
-"started_at": "2026-12-08T09:05:04",
+"started_at": "2026-12-08T21:43:46",
 "state": "1"
 },
 "21": {
 "in_service": false,
 "price": "190",
-"started_at": "2026-12-07T19:10:03",
+"started_at": "2026-12-08T13:59:54",
 "state": "1"
 },
 "22": {
@@ -110,7 +110,7 @@
 "5": {
 "in_service": false,
 "price": "500",
-"started_at": "2026-12-08T11:32:13",
+"started_at": "2026-12-08T19:10:34",
 "state": "0"
 },
 "6": {
@@ -122,19 +122,19 @@
 "7": {
 "in_service": false,
 "price": "1000",
-"started_at": "2026-12-08T11:56:33",
+"started_at": "2026-12-08T21:43:46",
 "state": "0"
 },
 "8": {
 "in_service": false,
 "price": "1200",
-"started_at": "2026-12-08T11:01:30",
+"started_at": "2026-12-08T13:59:54",
 "state": "0"
 },
 "9": {
 "in_service": false,
 "price": "1200",
-"started_at": "2026-12-08T11:42:07",
+"started_at": "2026-12-08T20:06:15",
 "state": "0"
 }
 }
