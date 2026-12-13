@@ -8,37 +8,37 @@
 "10": {
 "in_service": false,
 "price": "1000",
-"started_at": "2026-12-12T10:58:29",
-"state": "1"
+"started_at": "2026-12-12T12:39:10",
+"state": "0"
 },
 "11": {
 "in_service": false,
 "price": "1000",
-"started_at": "2026-12-12T10:47:23",
-"state": "1"
+"started_at": "2026-12-12T21:20:44",
+"state": "0"
 },
 "13": {
 "in_service": false,
 "price": "300",
-"started_at": "2026-12-12T10:40:43",
+"started_at": "2026-12-12T14:49:27",
 "state": "0"
 },
 "14": {
 "in_service": false,
 "price": "300",
-"started_at": "2026-12-11T17:39:12",
+"started_at": "2026-12-12T12:36:54",
 "state": "0"
 },
 "15": {
 "in_service": false,
 "price": "300",
-"started_at": "2026-12-12T07:16:26",
+"started_at": "2026-12-12T14:36:12",
 "state": "0"
 },
 "16": {
 "in_service": false,
 "price": "300",
-"started_at": "2026-12-11T18:06:31",
+"started_at": "2026-12-12T18:01:23",
 "state": "0"
 },
 "17": {
@@ -62,7 +62,7 @@
 "2": {
 "in_service": false,
 "price": "590",
-"started_at": "2026-12-08T18:05:38",
+"started_at": "2026-12-12T11:44:22",
 "state": "0"
 },
 "20": {
@@ -74,7 +74,7 @@
 "21": {
 "in_service": false,
 "price": "190",
-"started_at": "2026-12-09T13:13:51",
+"started_at": "2026-12-12T13:28:07",
 "state": "1"
 },
 "22": {
@@ -104,37 +104,37 @@
 "4": {
 "in_service": false,
 "price": "500",
-"started_at": "2026-12-12T10:55:43",
-"state": "1"
+"started_at": "2026-12-12T21:04:15",
+"state": "0"
 },
 "5": {
 "in_service": false,
 "price": "500",
-"started_at": "2026-12-12T10:46:36",
-"state": "1"
+"started_at": "2026-12-12T16:33:03",
+"state": "0"
 },
 "6": {
 "in_service": false,
 "price": "500",
 "started_at": "2026-12-12T10:42:47",
-"state": "1"
+"state": "0"
 },
 "7": {
 "in_service": false,
 "price": "1000",
-"started_at": "2026-12-12T10:32:16",
-"state": "1"
+"started_at": "2026-12-12T21:06:25",
+"state": "0"
 },
 "8": {
 "in_service": false,
 "price": "1200",
-"started_at": "2026-12-10T12:50:41",
+"started_at": "2026-12-12T13:28:07",
 "state": "0"
 },
 "9": {
 "in_service": false,
 "price": "1200",
-"started_at": "2026-12-12T09:53:51",
+"started_at": "2026-12-12T11:53:33",
 "state": "0"
 }
 }
