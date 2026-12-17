@@ -8,7 +8,7 @@
 "10": {
 "in_service": false,
 "price": "1000",
-"started_at": "2026-12-15T18:55:06",
+"started_at": "2026-12-16T21:20:55",
 "state": "0"
 },
 "11": {
@@ -20,25 +20,25 @@
 "13": {
 "in_service": false,
 "price": "300",
-"started_at": "2026-12-16T18:23:01",
+"started_at": "2026-12-16T23:34:22",
 "state": "0"
 },
 "14": {
 "in_service": false,
 "price": "300",
-"started_at": "2026-12-16T18:23:49",
+"started_at": "2026-12-16T22:05:37",
 "state": "0"
 },
 "15": {
 "in_service": false,
 "price": "300",
-"started_at": "2026-12-16T19:35:42",
+"started_at": "2026-12-17T00:23:34",
 "state": "0"
 },
 "16": {
 "in_service": false,
 "price": "300",
-"started_at": "2026-12-16T18:20:47",
+"started_at": "2026-12-16T20:39:41",
 "state": "0"
 },
 "17": {
@@ -62,7 +62,7 @@
 "2": {
 "in_service": false,
 "price": "590",
-"started_at": "2026-12-16T10:36:43",
+"started_at": "2026-12-16T22:26:54",
 "state": "0"
 },
 "20": {
