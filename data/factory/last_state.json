@@ -38,7 +38,7 @@
 "16": {
 "in_service": false,
 "price": "300",
-"started_at": "2026-12-17T18:51:59",
+"started_at": "2026-12-18T04:37:48",
 "state": "0"
 },
 "17": {
@@ -50,7 +50,7 @@
 "18": {
 "in_service": false,
 "price": "90",
-"started_at": "2026-12-15T20:40:10",
+"started_at": "2026-12-18T03:46:11",
 "state": "1"
 },
 "19": {
@@ -110,7 +110,7 @@
 "5": {
 "in_service": false,
 "price": "500",
-"started_at": "2026-12-17T18:27:31",
+"started_at": "2026-12-18T03:46:11",
 "state": "0"
 },
 "6": {
