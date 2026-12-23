@@ -557,3 +557,4 @@ ts_utc,machine_no,name,kind,spec,price_eur,state,in_service,started_at,duration_
 2026-12-23T01:34:24Z,6,Machine 6,mal,6,5.0,0,0,2026-12-23T00:53:16,40
 2026-12-23T01:39:25Z,14,SECHOIR 14,sec,15,3.0,0,0,2026-12-23T01:39:01,12
 2026-12-23T01:39:25Z,16,SECHOIR 16,sec,15,3.0,0,0,2026-12-23T01:38:21,16
+2026-12-23T07:55:35Z,10,Machine 10,mal,14,10.0,0,0,2026-12-22T20:06:21,40
