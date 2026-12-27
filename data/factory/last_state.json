@@ -3,13 +3,13 @@
 "in_service": true,
 "price": "590",
 "started_at": "2026-12-26T10:00:35",
-"state": "1"
+"state": "0"
 },
 "10": {
 "in_service": false,
 "price": "1000",
 "started_at": "2026-12-27T15:59:47",
-"state": "1"
+"state": "0"
 },
 "11": {
 "in_service": false,
@@ -20,49 +20,49 @@
 "13": {
 "in_service": false,
 "price": "300",
-"started_at": "2026-12-27T13:38:32",
+"started_at": "2026-12-27T18:48:31",
 "state": "0"
 },
 "14": {
 "in_service": false,
 "price": "300",
-"started_at": "2026-12-27T14:13:19",
+"started_at": "2026-12-27T18:46:23",
 "state": "0"
 },
 "15": {
 "in_service": false,
 "price": "300",
-"started_at": "2026-12-27T14:59:55",
+"started_at": "2026-12-27T18:36:31",
 "state": "0"
 },
 "16": {
 "in_service": false,
 "price": "300",
-"started_at": "2026-12-27T13:52:15",
+"started_at": "2026-12-27T18:28:49",
 "state": "0"
 },
 "17": {
 "in_service": false,
 "price": "90",
-"started_at": "2026-12-27T11:02:10",
+"started_at": "2026-12-27T17:59:12",
 "state": "1"
 },
 "18": {
 "in_service": false,
 "price": "90",
-"started_at": "2026-12-27T11:34:07",
+"started_at": "2026-12-27T17:27:17",
 "state": "1"
 },
 "19": {
 "in_service": false,
 "price": "90",
-"started_at": "2026-12-25T15:34:37",
+"started_at": "2026-12-27T18:07:37",
 "state": "1"
 },
 "2": {
 "in_service": false,
 "price": "590",
-"started_at": "2026-12-27T11:04:20",
+"started_at": "2026-12-27T18:09:36",
 "state": "0"
 },
 "20": {
@@ -102,21 +102,21 @@
 "state": "0"
 },
 "4": {
-"in_service": false,
+"in_service": true,
 "price": "500",
-"started_at": "2026-12-27T11:02:10",
+"started_at": "2026-12-27T18:06:54",
 "state": "0"
 },
 "5": {
 "in_service": false,
 "price": "500",
-"started_at": "2026-12-27T13:22:42",
+"started_at": "2026-12-27T17:27:17",
 "state": "0"
 },
 "6": {
 "in_service": false,
 "price": "500",
-"started_at": "2026-12-27T13:45:56",
+"started_at": "2026-12-27T18:07:37",
 "state": "0"
 },
 "7": {
@@ -129,7 +129,7 @@
 "in_service": false,
 "price": "1200",
 "started_at": "2026-12-27T16:07:09",
-"state": "1"
+"state": "0"
 },
 "9": {
 "in_service": false,
