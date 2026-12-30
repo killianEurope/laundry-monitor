@@ -8,43 +8,43 @@
 "10": {
 "in_service": false,
 "price": "1000",
-"started_at": "2026-12-30T09:32:55",
-"state": "1"
+"started_at": "2026-12-30T16:33:16",
+"state": "0"
 },
 "11": {
 "in_service": false,
 "price": "1000",
-"started_at": "2026-12-30T09:30:30",
+"started_at": "2026-12-30T14:54:19",
 "state": "0"
 },
 "13": {
 "in_service": false,
 "price": "300",
-"started_at": "2026-12-30T10:03:24",
+"started_at": "2026-12-30T17:38:20",
 "state": "0"
 },
 "14": {
 "in_service": false,
 "price": "300",
-"started_at": "2026-12-29T18:10:21",
+"started_at": "2026-12-30T16:26:59",
 "state": "0"
 },
 "15": {
 "in_service": false,
 "price": "300",
-"started_at": "2026-12-29T19:34:16",
+"started_at": "2026-12-30T16:14:45",
 "state": "0"
 },
 "16": {
 "in_service": false,
 "price": "300",
-"started_at": "2026-12-29T21:38:41",
+"started_at": "2026-12-30T16:05:57",
 "state": "0"
 },
 "17": {
 "in_service": false,
 "price": "90",
-"started_at": "2026-12-27T17:59:12",
+"started_at": "2026-12-30T15:35:47",
 "state": "1"
 },
 "18": {
@@ -62,7 +62,7 @@
 "2": {
 "in_service": false,
 "price": "590",
-"started_at": "2026-12-29T18:56:09",
+"started_at": "2026-12-30T14:25:00",
 "state": "0"
 },
 "20": {
@@ -74,7 +74,7 @@
 "21": {
 "in_service": false,
 "price": "190",
-"started_at": "2026-12-26T15:10:31",
+"started_at": "2026-12-30T14:13:03",
 "state": "1"
 },
 "22": {
@@ -104,19 +104,19 @@
 "4": {
 "in_service": false,
 "price": "500",
-"started_at": "2026-12-29T17:20:04",
+"started_at": "2026-12-30T15:35:47",
 "state": "0"
 },
 "5": {
 "in_service": false,
 "price": "500",
-"started_at": "2026-12-29T17:28:41",
+"started_at": "2026-12-30T14:49:59",
 "state": "0"
 },
 "6": {
 "in_service": false,
 "price": "500",
-"started_at": "2026-12-29T19:55:21",
+"started_at": "2026-12-30T15:09:43",
 "state": "0"
 },
 "7": {
@@ -128,13 +128,13 @@
 "8": {
 "in_service": false,
 "price": "1200",
-"started_at": "2026-12-29T12:15:31",
+"started_at": "2026-12-30T15:10:32",
 "state": "0"
 },
 "9": {
 "in_service": false,
 "price": "1200",
-"started_at": "2026-12-29T20:22:56",
+"started_at": "2026-12-30T14:53:36",
 "state": "0"
 }
 }
